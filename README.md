@@ -21,3 +21,13 @@ Several documents in this repository can be drafted in public, but they should n
 ## First Milestone
 
 Publish draft governance documents that let volunteers understand the project, open issues against unresolved decisions, and begin expert review.
+
+## Current Drafts
+
+- [DATA_LIFECYCLE.md](DATA_LIFECYCLE.md): collection, anonymization, review, scoring, aggregation, release, retention, and deletion.
+- [CONSENT_DRAFT.md](CONSENT_DRAFT.md): plain-language contributor and caregiver draft copy.
+- [REVIEW_PROTOCOL.md](REVIEW_PROTOCOL.md): reviewer access, prohibited actions, review states, and calibration.
+- [MVP_REVIEW_CHECKLIST.md](MVP_REVIEW_CHECKLIST.md): gates before real uploads and public release.
+
+These documents are working drafts. They are meant to expose decisions and open
+questions early, not to replace legal, IRB, privacy, or security review.
