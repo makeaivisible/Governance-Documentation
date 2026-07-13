@@ -28,6 +28,10 @@ Publish draft governance documents that let volunteers understand the project, o
 - [CONSENT_DRAFT.md](CONSENT_DRAFT.md): plain-language contributor and caregiver draft copy.
 - [REVIEW_PROTOCOL.md](REVIEW_PROTOCOL.md): reviewer access, prohibited actions, review states, and calibration.
 - [MVP_REVIEW_CHECKLIST.md](MVP_REVIEW_CHECKLIST.md): gates before real uploads and public release.
+- [CONNECTOR_ARCHITECTURE.md](CONNECTOR_ARCHITECTURE.md): connector-first MVP direction, authorization, sync, and privacy boundaries.
+- [END_TO_END_DEMO.md](END_TO_END_DEMO.md): current synthetic demo path across the repos.
+- [LIVE_SITE_INTEGRATION.md](LIVE_SITE_INTEGRATION.md): how GitHub work should map back to makeaivisible.org.
+- [GITHUB_ISSUE_CLEANUP.md](GITHUB_ISSUE_CLEANUP.md): maintainer checklist for closing/updating MVP issues.
 
 These documents are working drafts. They are meant to expose decisions and open
 questions early, not to replace legal, IRB, privacy, or security review.
